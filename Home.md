@@ -1,1 +1,3 @@
-Welcome to the T-Enhanced wiki!
+##Installation
+- [Fresh Install](#)
+- [Upgrade to a newer version](#)
