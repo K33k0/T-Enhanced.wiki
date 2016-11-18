@@ -6,14 +6,29 @@ Requirements
 
 Clean Install
 ---
+1. Download the latest release from [here](https://github.com/k33k00/T-Enhanced/releases) Ensure you download **Source Code (ZIP)**
 
+2. Unzip the downloaded zip file to a location of your choosing
 
+3. Run T-Enhanced.exe
 
 Upgrading
 ---
+1. Download the latest release from [here](https://github.com/k33k00/T-Enhanced/releases) Ensure you download **T-Enhanced.exe**
 
+2. Close any existing T-Enhanced instances
 
-Running from source
+3. Overwrite your existing T-Enhanced.exe
+
+Running from source (Current Master Build)
 ---
 #### Additional Requirements
 - The latest version of [AutoHotKey](https://github.com/Lexikos/AutoHotkey_L/releases)
+
+---
+
+1. Download the latest source from [here](https://github.com/k33k00/T-Enhanced/archive/master.zip)
+
+2. Unzip to a location of your choosing
+
+3. run T-Enhanced.ahk
