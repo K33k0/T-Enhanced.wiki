@@ -6,7 +6,7 @@ Requirements
 
 Clean Install
 ---
-1. Download the latest release from [here](https://github.com/k33k00/T-Enhanced/releases). Ensure you download **Source Code (ZIP)**
+1. Download the latest release from . Ensure you download **Source Code (ZIP)**
 
 2. Unzip the downloaded zip file to a location of your choosing
 
@@ -27,7 +27,7 @@ Running from source (Current Master Build)
 
 ---
 
-1. Download the latest source from [here](https://github.com/k33k00/T-Enhanced/archive/master.zip)
+1. Download the latest source from 
 
 2. Unzip to a location of your choosing
 
